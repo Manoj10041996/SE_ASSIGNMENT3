@@ -1,0 +1,6 @@
+During Sprint 1, the team faced issues with module imports and relative paths while dividing the dashboard code into multiple files. 
+Database connection errors such as “unable to open file” delayed progress until correct paths were fixed. 
+The GUI layout required several adjustments to align menus properly. 
+ER-diagram relationships and arrow directions caused confusion initially but were corrected using class notes.
+Sample data insertion produced SQL and path errors, which were resolved after verifying the working directory. 
+Overall, Sprint 1 concluded successfully with a functional dashboard, database, and verified test results.

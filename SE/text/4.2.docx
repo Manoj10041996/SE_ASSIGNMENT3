@@ -1,0 +1,21 @@
+Objective:
+To design normalized database tables for Peer-to-Peer Rental Hub (Sprint 1) that store user, item, rental, payment, and feedback data.
+Implemented using SQLite 3, file name rental_hub_sprint1.db, created via create_tables.py.
+
+The database design for the Peer-to-Peer Rental Hub consists of five main entities: user_file, item_file, rental_file, payment_file, and feedback_file.
+Each table stores specific data related to users, items, rentals, payments, and feedback.
+
+user_file → item_file : One user can own many items (1 → *).
+
+user_file → rental_file : One user can make multiple rentals (1 → *).
+
+item_file → rental_file : One item can be rented many times (1 → *).
+
+rental_file → payment_file : Each rental has one payment (1 → 1).
+
+item_file → feedback_file : One item can receive multiple feedback entries (1 → *).
+
+user_file → feedback_file : One user can give multiple feedbacks (1 → *).
+
+
+

@@ -1,0 +1,10 @@
+As a registered user, I want to log in and access the Peer-to-Peer Rental Hub dashboard so that I can view, rent, 
+and manage items easily through an intuitive interface.
+
+As an item owner, I want to list my items for rent by entering details such as name, category, and price,
+so that renters can find and book them.
+
+As a renter, I want to search and rent available items, make payments securely, and provide feedback after use.
+
+This sprint focused on delivering the dashboard UI, database setup, ER design, and test data integration for core 
+system functionality.

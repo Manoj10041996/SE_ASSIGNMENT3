@@ -1,0 +1,48 @@
+Algorithm 1 – User Registration
+
+ Start
+ Input name, email, password, role
+ Validate email and password
+ Insert record into user_file
+ Display “Registration Successful”
+ End
+
+Algorithm 2 – User Login
+
+ Start
+ Input email and password
+ Search user_file for match
+ If match → login success; else show error
+ End
+
+Algorithm 3 – Add Item
+
+ Start
+ Input owner_id, title, category, price, description
+ Validate fields
+ Insert into item_file
+ Confirm addition
+ End
+
+Algorithm 4 – Create Rental
+
+ Start
+ Input renter_id, item_id, dates
+ Check availability
+ Insert into rental_file (status = Active)
+ End
+
+Algorithm 5 – Record Payment
+
+ Start
+ Input rental_id, amount, method, remarks
+ Insert into payment_file
+ Update rental status = “Paid”
+ End
+
+Algorithm 6 – Submit Feedback
+
+ Start
+ Input item_id, renter_id, rating, comment
+ Insert into feedback_file
+ End
